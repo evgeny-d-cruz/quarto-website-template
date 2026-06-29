@@ -1,0 +1,14 @@
+name: Quarto Publish (with Conda)
+
+on:
+  workflow_dispatch:
+  push:
+    branches: main
+
+jobs:
+  call-workflow:
+    uses: evgeny-d-cruz/gh-workflows/.github/workflows/quarto-conda-publish.yml@main
+    permissions:
+      contents: write
+      id-token: write
+      pages: write

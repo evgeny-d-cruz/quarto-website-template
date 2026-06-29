@@ -1,0 +1,11 @@
+name: env
+channels:
+  - conda-forge
+dependencies:
+  - python
+  - sage
+  - jupyter
+  - scipy
+  - seaborn
+  - numpy
+  - matplotlib
